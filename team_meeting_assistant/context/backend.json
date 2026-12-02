@@ -1,0 +1,11 @@
+{
+  "project": "backend",
+  "title": "Backend API",
+  "description": "REST API and background workers serving the web and mobile clients. Replace this file with your real project context.",
+  "tech": ["Python", "FastAPI", "PostgreSQL", "Redis", "Celery"],
+  "notes": [
+    "Token-based authentication with refresh tokens.",
+    "Rate limiting is enforced per API key.",
+    "Database migrations run through Alembic before each deploy."
+  ]
+}

@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { font-family: "Figtree Variable", system-ui, sans-serif; }
+  body { @apply bg-paper text-ink antialiased; }
+  :focus-visible { outline: 2px solid #0F766E; outline-offset: 2px; }
+  h1, h2, h3 { @apply tracking-tight; }
+}
+
+@layer components {
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-md px-3.5 py-2 text-sm font-medium transition-colors disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-primary { @apply btn bg-accent text-white hover:bg-accent-dark; }
+  .btn-secondary { @apply btn border border-line bg-white text-ink hover:bg-paper; }
+  .btn-danger { @apply btn border border-bad/30 bg-white text-bad hover:bg-bad-soft; }
+  .btn-quiet { @apply btn px-2 py-1 text-muted hover:bg-paper hover:text-ink; }
+  .input { @apply w-full rounded-md border border-line bg-white px-3 py-2 text-sm text-ink placeholder:text-faint focus:border-accent; }
+  .label { @apply mb-1 block text-sm font-medium text-ink; }
+  .hint { @apply mt-1 text-xs text-muted; }
+  .panel { @apply rounded-lg border border-line bg-white; }
+  .tbl { @apply w-full text-left text-sm; }
+  .tbl th { @apply border-b border-line px-4 py-2.5 text-xs font-medium text-muted; }
+  .tbl td { @apply border-b border-line px-4 py-3 align-top; }
+  .tbl tr:last-child td { @apply border-b-0; }
+  .tbl tbody tr:hover { @apply bg-paper/60; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .pulse-dot { animation: pulse-dot 1.2s ease-in-out infinite; }
+  @keyframes pulse-dot { 0%, 100% { opacity: .25; } 50% { opacity: 1; } }
+}

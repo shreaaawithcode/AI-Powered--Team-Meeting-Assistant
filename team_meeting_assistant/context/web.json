@@ -1,0 +1,11 @@
+{
+  "project": "web",
+  "title": "Web Dashboard",
+  "description": "Customer-facing web application. Replace this file with your real project context.",
+  "tech": ["React", "TypeScript", "Vite", "Tailwind CSS"],
+  "notes": [
+    "Shares design tokens with the mobile app.",
+    "Uses the same REST API as mobile; pagination is cursor-based.",
+    "Target: Lighthouse performance score above 90."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "project": "app",
+  "title": "Mobile App",
+  "description": "Customer-facing mobile app (iOS and Android) for the product. Replace this file with your real project context.",
+  "tech": ["React Native", "TypeScript", "Push notifications", "Offline cache"],
+  "notes": [
+    "Releases ship through app-store review; plan for 2-3 days of lead time.",
+    "Authentication uses the shared backend token API.",
+    "Offline mode caches the last 30 days of user data."
+  ]
+}
